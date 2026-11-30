@@ -67,6 +67,8 @@ Navigation retains current-page semantics and a disclosure menu on mobile, with 
 
 Buttons use visible focus, hover and pressed feedback. Disabled controls use reduced opacity and a not-allowed cursor. Filters expose aria-pressed. Contact validation associates errors with fields, keeps entered values on failure and reserves feedback space. Native controls and email links remain recognizable.
 
+The quote form uses native single-select controls and accepts the platform-owned option popup. Its project description field keeps a fixed resize handle hidden and grows with the entered text.
+
 Motion is restricted to short hover transitions, respecting prefers-reduced-motion. Global scrollbar tokens cover thumb, track, hover and active states; forced colors uses system colors.
 
 ## Do's and Don'ts

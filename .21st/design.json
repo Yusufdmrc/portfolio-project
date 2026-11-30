@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "project": {
+    "name": "portfolio-project",
+    "productType": null,
+    "stack": [
+      "nextjs",
+      "react",
+      "shadcn",
+      "tailwind-v4"
+    ]
+  },
+  "sources": {
+    "tokens": [
+      "src/app/globals.css"
+    ],
+    "components": [
+      "src/components/ui"
+    ],
+    "assets": [
+      "public/images"
+    ],
+    "instructions": [
+      "DESIGN.md"
+    ]
+  },
+  "design": {
+    "colorMode": "light-and-dark",
+    "colors": {
+      "--color-background": {
+        "value": "var(--background)",
+        "source": "src/app/globals.css"
+      },
+      "--color-foreground": {
+        "value": "var(--foreground)",
+        "source": "src/app/globals.css"
+      },
+      "--color-border": {
+        "value": "var(--line)",
+        "source": "src/app/globals.css"
+      },
+      "--color-ring": {
+        "value": "var(--accent)",
+        "source": "src/app/globals.css"
+      },
+      "--background": {
+        "value": "#101c2d",
+        "source": "src/app/globals.css"
+      },
+      "--foreground": {
+        "value": "#edf3fc",
+        "source": "src/app/globals.css"
+      },
+      "--muted": {
+        "value": "#a9b9cd",
+        "source": "src/app/globals.css"
+      },
+      "--accent": {
+        "value": "#91b6ff",
+        "source": "src/app/globals.css"
+      }
+    },
+    "typography": {
+      "--font-sans": {
+        "value": "var(--font-body)",
+        "source": "src/app/globals.css"
+      },
+      "--font-mono": {
+        "value": "ui-monospace, monospace",
+        "source": "src/app/globals.css"
+      }
+    },
+    "spacing": {},
+    "radius": {
+      "--radius-sm": {
+        "value": "0.35rem",
+        "source": "src/app/globals.css"
+      },
+      "--radius-md": {
+        "value": "0.55rem",
+        "source": "src/app/globals.css"
+      },
+      "--radius-lg": {
+        "value": "0.8rem",
+        "source": "src/app/globals.css"
+      },
+      "--radius-xl": {
+        "value": "1rem",
+        "source": "src/app/globals.css"
+      },
+      "--radius": {
+        "value": "0.55rem",
+        "source": "src/app/globals.css"
+      }
+    },
+    "shadows": {},
+    "motion": {},
+    "density": "unknown"
+  },
+  "components": {
+    "installed": [
+      "badge",
+      "Button",
+      "Input",
+      "Textarea"
+    ],
+    "preferredPrimitives": [
+      "radix-ui"
+    ],
+    "patterns": []
+  },
+  "constraints": {
+    "must": [],
+    "avoid": []
+  },
+  "decisions": [],
+  "evidence": [
+    {
+      "fact": "components.installed",
+      "source": "src/components/ui"
+    },
+    {
+      "fact": "design.colorMode:light-and-dark",
+      "source": "src/app/globals.css"
+    },
+    {
+      "fact": "design.tokens",
+      "source": "src/app/globals.css"
+    },
+    {
+      "fact": "project.instructions",
+      "source": "DESIGN.md"
+    },
+    {
+      "fact": "project.stack:nextjs",
+      "source": "package.json"
+    },
+    {
+      "fact": "project.stack:react",
+      "source": "package.json"
+    },
+    {
+      "fact": "project.stack:shadcn",
+      "source": "components.json"
+    },
+    {
+      "fact": "project.stack:tailwind-v4",
+      "source": "package.json"
+    }
+  ],
+  "generatedAt": "2026-11-30T17:24:03.260Z"
+}

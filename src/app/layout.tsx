@@ -3,6 +3,7 @@ import { Inter, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+import { siteUrl } from "@/lib/site";
 
 const inter = Inter({ subsets: ["latin", "latin-ext"], variable: "--font-body" });
 const display = Space_Grotesk({ subsets: ["latin", "latin-ext"], variable: "--font-display" });
@@ -21,14 +22,12 @@ export const metadata: Metadata = {
   verification: {
     google: "googleb16400e2a5218364",
   },
-  metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL || "https://yusufdemircii.me"
-  ),
+  metadataBase: new URL(siteUrl),
   openGraph: {
     title: "Yusuf Demirci | Yazılım Mühendisi",
     description:
       "Web ve mobil uygulama geliştirme ile test otomasyonu alanlarında çalışan yazılım mühendisi",
-    url: process.env.NEXT_PUBLIC_SITE_URL || "https://yusufdemircii.me",
+    url: siteUrl,
     siteName: "Yusuf Demirci Portfolio",
     locale: "tr_TR",
     type: "website",
@@ -49,7 +48,7 @@ export const metadata: Metadata = {
     images: ["/images/og-image.jpg"],
   },
   alternates: {
-    canonical: process.env.NEXT_PUBLIC_SITE_URL || "https://yusufdemircii.me",
+    canonical: siteUrl,
   },
   icons: {
     icon: [
@@ -103,8 +102,7 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "Person",
               name: "Yusuf Demirci",
-              url:
-                process.env.NEXT_PUBLIC_SITE_URL || "https://yusufdemircii.me",
+              url: siteUrl,
               jobTitle: "Yazılım Mühendisi",
               worksFor: {
                 "@type": "Organization",

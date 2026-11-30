@@ -37,6 +37,10 @@ export default function ContactPage() {
         <section className="contact-form-panel" aria-labelledby="contact-form-heading">
           <h2 id="contact-form-heading">Mesaj gönderin</h2>
           <ContactForm />
+          <p className="contact-quote-note">
+            Bir proje için hizmet, bütçe ve teslimat bilgilerini de paylaşabilirsiniz.{' '}
+            <Link href="/teklif-al">Teklif formuna geçin <ArrowUpRight size={14} aria-hidden="true" /></Link>
+          </p>
         </section>
       </div>
     </div>

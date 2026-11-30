@@ -1,8 +1,9 @@
 import { MetadataRoute } from "next";
+import { services } from "@/data/services";
+import { siteUrl } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl =
-    process.env.NEXT_PUBLIC_SITE_URL || "https://yusufdemircii.me";
+  const baseUrl = siteUrl;
 
   // Blog yazıları için static URL'ler
   const blogPosts = [
@@ -18,6 +19,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${baseUrl}/blog/${slug}`,
     lastModified: new Date(),
     changeFrequency: "weekly" as const,
+    priority: 0.8,
+  }));
+
+  const serviceUrls = services.map((service) => ({
+    url: `${baseUrl}/hizmetler/${service.slug}`,
+    lastModified: new Date(),
+    changeFrequency: "monthly" as const,
     priority: 0.8,
   }));
 
@@ -52,6 +60,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.7,
     },
+    {
+      url: `${baseUrl}/hizmetler`,
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/teklif-al`,
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    ...serviceUrls,
     ...blogUrls,
   ];
 }

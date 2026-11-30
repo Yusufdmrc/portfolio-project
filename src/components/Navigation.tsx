@@ -7,9 +7,11 @@ import { Menu, Moon, Sun, X } from "lucide-react";
 
 const navigation = [
   { name: "Ana sayfa", href: "/" },
+  { name: "Hizmetler", href: "/hizmetler" },
   { name: "Hakkımda", href: "/about" },
   { name: "Projeler", href: "/projects" },
   { name: "Yazılar", href: "/blog" },
+  { name: "İletişim", href: "/contact" },
 ];
 
 export default function Navigation() {
@@ -71,7 +73,7 @@ export default function Navigation() {
           <button className="theme-toggle" type="button" onClick={toggleTheme} aria-label={darkMode ? "Açık temaya geç" : "Koyu temaya geç"}>
             {darkMode ? <Sun size={17} /> : <Moon size={17} />}
           </button>
-          <Link className="nav-contact" href="/contact">İletişim <span aria-hidden="true">↗</span></Link>
+          <Link className="nav-contact" href="/teklif-al" aria-current={pathname.startsWith("/teklif-al") ? "page" : undefined}>Teklif al <span aria-hidden="true">↗</span></Link>
           <button ref={menuButton} aria-controls="mobile-navigation" className="menu-toggle" type="button" onClick={() => setMenuOpen((open) => !open)} aria-expanded={menuOpen} aria-label={menuOpen ? "Menüyü kapat" : "Menüyü aç"}>
             {menuOpen ? <X size={20} /> : <Menu size={20} />}
           </button>
@@ -84,7 +86,7 @@ export default function Navigation() {
             const active = item.href === "/" ? pathname === "/" : pathname.startsWith(item.href);
             return <Link key={item.href} href={item.href} className={active ? "is-active" : ""} aria-current={active ? "page" : undefined}>{item.name}<span aria-hidden="true">↗</span></Link>;
           })}
-          <Link href="/contact" className="mobile-contact">Birlikte çalışalım <span aria-hidden="true">↗</span></Link>
+          <Link href="/teklif-al" className="mobile-contact" aria-current={pathname.startsWith("/teklif-al") ? "page" : undefined}>Teklif talebi gönder <span aria-hidden="true">↗</span></Link>
         </div>
       )}
     </header>

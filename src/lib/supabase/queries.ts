@@ -5,15 +5,6 @@ import { supabase, ContactMessageInsert, ContactMessage } from "./client";
  */
 export async function saveContactMessage(data: ContactMessageInsert) {
   try {
-    console.log("Attempting to save contact message:", data);
-
-    // Auth durumunu kontrol et
-    const {
-      data: { user },
-      error: authError,
-    } = await supabase.auth.getUser();
-    console.log("Auth status:", { user: user?.id || "anonymous", authError });
-
     const { data: result, error } = await supabase
       .from("contact_messages")
       .insert([data])
@@ -38,7 +29,6 @@ export async function saveContactMessage(data: ContactMessageInsert) {
       throw error;
     }
 
-    console.log("Contact message saved successfully:", result);
     return { success: true, data: result };
   } catch (error) {
     console.error("Error saving contact message:", error);

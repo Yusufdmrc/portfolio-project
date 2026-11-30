@@ -1,0 +1,7 @@
+{
+  "profile": "brand",
+  "sourceRoots": ["src"],
+  "ownership": {
+    "Select/Listbox": "native"
+  }
+}
