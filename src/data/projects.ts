@@ -3,25 +3,9 @@ export type ProjectVisualKind = "web" | "test" | "mobile" | "api";
 
 export const projects = [
   {
-    id: "tavol-turkiye",
-    title: "Tavol Türkiye",
-    href: "https://tavolturkiye.com/",
-    group: "web",
-    category: "Web geliştirme",
-    visual: "web",
-  },
-  {
     id: "afd-elektronik",
     title: "AFD Elektronik",
     href: "https://afdelektronik.com/",
-    group: "web",
-    category: "Web geliştirme",
-    visual: "web",
-  },
-  {
-    id: "huminex-website",
-    title: "Huminex Website",
-    href: "https://website-g69i.vercel.app/tr",
     group: "web",
     category: "Web geliştirme",
     visual: "web",
@@ -35,9 +19,25 @@ export const projects = [
     visual: "web",
   },
   {
+    id: "tavol-turkiye",
+    title: "Tavol Türkiye",
+    href: "https://tavolturkiye.com/",
+    group: "web",
+    category: "Web geliştirme",
+    visual: "web",
+  },
+  {
     id: "eke-tr",
     title: "EKE TR",
     href: "https://eketr.com/",
+    group: "web",
+    category: "Web geliştirme",
+    visual: "web",
+  },
+  {
+    id: "huminex-website",
+    title: "Huminex Website",
+    href: "https://website-g69i.vercel.app/tr",
     group: "web",
     category: "Web geliştirme",
     visual: "web",
@@ -75,7 +75,7 @@ export const projects = [
 ] as const;
 
 export const selectedProjectIds = [
-  "tavol-turkiye",
   "afd-elektronik",
-  "appium-test-automation",
+  "sebat-havalandirma",
+  "tavol-turkiye",
 ] as const;

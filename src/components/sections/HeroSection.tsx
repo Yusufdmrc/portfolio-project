@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowDown, ArrowUpRight, Download, Github, Linkedin } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Github, Linkedin } from "lucide-react";
 
 const focusAreas = ["Web geliştirme", "Mobil uygulama geliştirme", "Test otomasyonu"];
 
@@ -9,13 +9,15 @@ export default function HeroSection() {
     <section className="hero-section page-width" aria-labelledby="hero-title">
       <div className="hero-copy">
         <div className="eyebrow hero-eyebrow"><span className="status-dot" /> İstanbul, Türkiye <span className="eyebrow-divider">/</span> Yazılım mühendisi</div>
-        <h1 id="hero-title">Yazılım<br />mühendisi<span className="hero-period">.</span></h1>
+        <h1 id="hero-title" className="hero-title-statement">
+          Fikirleri güçlü<br />dijital çözümlere<br />dönüştürüyorum<span className="hero-period">.</span>
+        </h1>
         <p className="hero-name">Yusuf Demirci</p>
-        <p className="hero-lede">Web ve mobil uygulamalar geliştiriyorum; test otomasyonu projeleri üzerinde çalışıyorum.</p>
-        <p className="hero-description">Geliştirme ve kalite deneyimimi bir araya getirerek fikirleri çalışan, güvenilir yazılımlara dönüştürüyorum.</p>
+        <p className="hero-lede">İşletmelere özel modern web siteleri, mobil uygulamalar ve akıllı otomasyon sistemleri geliştiriyorum.</p>
+        <p className="hero-description">Yazılım geliştirme ve kalite mühendisliği deneyimimi bir araya getirerek güvenilir, kullanıcı dostu ve işletmenize değer katan dijital çözümler sunuyorum.</p>
         <div className="hero-actions">
-          <Link href="/projects" className="button button-dark">Çalışmaları gör <ArrowUpRight size={17} /></Link>
-          <a href="/YusufDemirci_CV.pdf" download className="button button-quiet"><Download size={16} /> Özgeçmiş</a>
+          <Link href="/projects" className="button button-dark">Projelerimi İncele <ArrowUpRight size={17} /></Link>
+          <Link href="/hizmetler" className="button button-quiet">Hizmetlerimi Keşfet <ArrowUpRight size={17} /></Link>
         </div>
         <div className="hero-socials" aria-label="Sosyal profiller">
           <a href="https://github.com/Yusufdmrc" target="_blank" rel="noopener noreferrer"><Github size={17} /> GitHub</a>

@@ -10,7 +10,6 @@ const navigation = [
   { name: "Hizmetler", href: "/hizmetler" },
   { name: "Hakkımda", href: "/about" },
   { name: "Projeler", href: "/projects" },
-  { name: "Yazılar", href: "/blog" },
   { name: "İletişim", href: "/contact" },
 ];
 
