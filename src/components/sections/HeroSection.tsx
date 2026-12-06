@@ -1,6 +1,6 @@
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowDown, ArrowUpRight, Github, Linkedin } from "lucide-react";
+import HeroSolutionVisual from "@/components/sections/HeroSolutionVisual";
 
 const focusAreas = ["Web geliştirme", "Mobil uygulama geliştirme", "Test otomasyonu"];
 
@@ -26,13 +26,7 @@ export default function HeroSection() {
         </div>
       </div>
 
-      <div className="hero-portrait-wrap">
-
-        <div className="portrait-frame">
-          <Image src="/images/yusuf-profile.jpeg" alt="Yusuf Demirci" fill priority sizes="(max-width: 760px) 80vw, 420px" className="portrait-image" />
-        </div>
-        <div className="portrait-caption"><span>Yazılım mühendisi</span><span>İstanbul, TR</span></div>
-      </div>
+      <HeroSolutionVisual />
 
       <div className="hero-bottomline">
         <span className="eyebrow">Odak alanlarım</span>

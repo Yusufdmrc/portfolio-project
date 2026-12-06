@@ -1,10 +1,3 @@
-# Profile Image Placeholder
+# Site görselleri
 
-Bu dosya, gerçek profil fotoğrafınızı `public/images/profile.jpg` olarak eklemeniz gerektiğini hatırlatır.
-
-Profil fotoğrafı özellikleri:
-
-- Boyut: 400x400 piksel (kare format)
-- Format: JPG veya PNG
-- Kaliteli ve profesyonel görünüm
-- Optimizasyon: Web için optimize edilmiş (dosya boyutu < 100KB)
+Ana sayfa görseli kişisel fotoğraf yerine `HeroSolutionVisual` bileşenindeki erişilebilir arayüz çizimleriyle oluşturulur.

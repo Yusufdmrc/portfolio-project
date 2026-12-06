@@ -31,33 +31,15 @@ export const metadata: Metadata = {
     siteName: "Yusuf Demirci Portfolio",
     locale: "tr_TR",
     type: "website",
-    images: [
-      {
-        url: "/images/og-image.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Yusuf Demirci Portfolio",
-      },
-    ],
   },
   twitter: {
-    card: "summary_large_image",
+    card: "summary",
     title: "Yusuf Demirci | Yazılım Mühendisi",
     description: "Web ve mobil uygulama geliştirme, test otomasyonu",
     creator: "@yusufdemirci",
-    images: ["/images/og-image.jpg"],
   },
   alternates: {
     canonical: siteUrl,
-  },
-  icons: {
-    icon: [
-      { url: "/images/yusuf-profile.jpeg", sizes: "16x16", type: "image/jpeg" },
-      { url: "/images/yusuf-profile.jpeg", sizes: "32x32", type: "image/jpeg" },
-      { url: "/images/yusuf-profile.jpeg", sizes: "48x48", type: "image/jpeg" },
-    ],
-    shortcut: "/images/yusuf-profile.jpeg",
-    apple: { url: "/images/yusuf-profile.jpeg", sizes: "180x180" },
   },
 };
 
@@ -77,24 +59,6 @@ export default function RootLayout({
     <html lang="tr" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: `try{var t=localStorage.getItem("theme");document.documentElement.classList.toggle("dark",t==="dark"||(!t&&matchMedia("(prefers-color-scheme: dark)").matches))}catch{}` }} />
-        <link
-          rel="icon"
-          type="image/jpeg"
-          sizes="16x16"
-          href="/images/yusuf-profile.jpeg"
-        />
-        <link
-          rel="icon"
-          type="image/jpeg"
-          sizes="32x32"
-          href="/images/yusuf-profile.jpeg"
-        />
-        <link rel="shortcut icon" href="/images/yusuf-profile.jpeg" />
-        <link
-          rel="apple-touch-icon"
-          sizes="180x180"
-          href="/images/yusuf-profile.jpeg"
-        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
