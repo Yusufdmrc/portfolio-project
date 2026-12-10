@@ -25,7 +25,7 @@ export default function Home() {
         <div className="work-grid">
           {selectedWork.map((project) => (
             <a className="work-card" href={project.href} target="_blank" rel="noopener noreferrer" key={project.id}>
-              <ProjectVisual kind={project.visual} title={project.title} />
+              <ProjectVisual kind={project.visual} title={project.title} image={"image" in project ? project.image : undefined} />
               <div className="work-meta"><span>{project.category}</span><ArrowUpRight size={14} aria-hidden="true" /></div>
               <h3>{project.title}</h3>
               {"description" in project && <p>{project.description}</p>}

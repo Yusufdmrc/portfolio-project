@@ -1,58 +1,33 @@
-import { AppWindow, ArrowDown, Bot, Smartphone } from "lucide-react";
+import Image from "next/image";
+
+const shots = [
+  { id: "eke-tr", url: "eketr.com", title: "EKE TR" },
+  { id: "huminex-website", url: "huminex", title: "Huminex" },
+] as const;
 
 export default function HeroSolutionVisual() {
   return (
-    <div
-      className="hero-solution-art"
-      role="img"
-      aria-label="Web, mobil uygulama ve otomasyon çözümlerini anlatan dijital ürün şeması"
-    >
-      <div className="solution-art-heading">
-        <span className="solution-art-kicker">Dijital ürünler</span>
-        <span className="solution-art-index">01 <span>/</span> 03</span>
-      </div>
-
-      <div className="solution-art-canvas" aria-hidden="true">
-        <div className="solution-browser">
-          <div className="solution-browser-bar">
-            <span className="solution-browser-dots"><i /><i /><i /></span>
-            <span className="solution-browser-url">isletmeniz.com</span>
-            <AppWindow size={15} strokeWidth={1.7} />
-          </div>
-          <div className="solution-browser-content">
-            <div className="solution-web-copy">
-              <span className="solution-overline">WEB / 01</span>
-              <strong>İşiniz için<br />güçlü bir başlangıç.</strong>
-              <span className="solution-copy-line" />
-              <span className="solution-copy-line short" />
-              <span className="solution-mini-button" />
+    <figure className="hero-showcase">
+      <div className="hero-showcase-stage">
+        {shots.map((shot, index) => (
+          <div className={`hero-frame hero-frame-${index === 0 ? "back" : "front"}`} key={shot.id}>
+            <div className="hero-frame-bar" aria-hidden="true">
+              <span className="hero-frame-dots"><i /><i /><i /></span>
+              <span className="hero-frame-url">{shot.url}</span>
             </div>
-            <div className="solution-web-layout">
-              <span className="solution-layout-bar" />
-              <span className="solution-layout-block" />
-              <span className="solution-layout-block small" />
-            </div>
+            <Image
+              src={`/images/projects/${shot.id}.webp`}
+              alt={`${shot.title} web sitesinin ana sayfası`}
+              width={2400}
+              height={1500}
+              quality={90}
+              priority={index === 1}
+              sizes="(max-width: 760px) 90vw, 480px"
+            />
           </div>
-        </div>
-
-        <span className="solution-connector-stem" />
-        <span className="solution-connector-branch" />
-        <div className="solution-nodes">
-          <div className="solution-node">
-            <span className="solution-node-icon"><Smartphone size={17} strokeWidth={1.7} /></span>
-            <span><small>MOBİL / 02</small><strong>Uygulama</strong></span>
-          </div>
-          <div className="solution-node">
-            <span className="solution-node-icon"><Bot size={18} strokeWidth={1.7} /></span>
-            <span><small>İŞ AKIŞI / 03</small><strong>Otomasyon</strong></span>
-          </div>
-        </div>
+        ))}
       </div>
-
-      <div className="solution-art-footer">
-        <span>İhtiyaca göre tasarlanır</span>
-        <ArrowDown size={15} strokeWidth={1.7} />
-      </div>
-    </div>
+      <figcaption className="hero-showcase-caption">Yayındaki projelerimden: EKE TR ve Huminex</figcaption>
+    </figure>
   );
 }

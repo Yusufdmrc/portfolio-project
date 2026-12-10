@@ -4,6 +4,7 @@ export type ProjectVisualKind = "web" | "test" | "mobile" | "api";
 export const projects = [
   {
     id: "afd-elektronik",
+    image: "/images/projects/afd-elektronik.webp",
     title: "AFD Elektronik",
     href: "https://afdelektronik.com/",
     group: "web",
@@ -12,6 +13,7 @@ export const projects = [
   },
   {
     id: "sebat-havalandirma",
+    image: "/images/projects/sebat-havalandirma.webp",
     title: "Sebat Havalandırma",
     href: "https://sebathavalandirma.com/",
     group: "web",
@@ -20,6 +22,7 @@ export const projects = [
   },
   {
     id: "tavol-turkiye",
+    image: "/images/projects/tavol-turkiye.webp",
     title: "Tavol Türkiye",
     href: "https://tavolturkiye.com/",
     group: "web",
@@ -28,6 +31,7 @@ export const projects = [
   },
   {
     id: "eke-tr",
+    image: "/images/projects/eke-tr.webp",
     title: "EKE TR",
     href: "https://eketr.com/",
     group: "web",
@@ -36,6 +40,7 @@ export const projects = [
   },
   {
     id: "huminex-website",
+    image: "/images/projects/huminex-website.webp",
     title: "Huminex Website",
     href: "https://website-g69i.vercel.app/tr",
     group: "web",

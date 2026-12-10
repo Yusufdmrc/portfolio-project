@@ -62,10 +62,10 @@ export default function ProjectsPage() {
             <div className="project-grid" aria-live="polite">
               {groupProjects.map((project) => (
                 <article className="project-card" key={project.id}>
-                  <ProjectVisual kind={project.visual} title={project.title} />
+                  <ProjectVisual kind={project.visual} title={project.title} image={"image" in project ? project.image : undefined} />
                   <div className="project-card-info">
-                    <h3>{project.title}</h3>
                     <span className="project-category">{project.category}</span>
+                    <h3>{project.title}</h3>
                   </div>
                   {"description" in project && <p className="project-description">{project.description}</p>}
                   {"technologies" in project && (
